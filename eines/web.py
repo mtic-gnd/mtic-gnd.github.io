@@ -30,7 +30,7 @@ import sys
 
 ARREL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMINI = "https://mtic.cat"
-VERSIO = "202611281700"
+VERSIO = "202611281730"
 MAPS = "https://www.google.com/maps?cid=5369165064477127583"
 INSTAGRAM = "https://www.instagram.com/mtic.gandesa/"
 TEL = "+34711550872"
@@ -49,7 +49,7 @@ PARELLES = [
     ("/xarxes-wifi.html", "/es/redes-wifi.html", "serveis", True),
     ("/pagines-web.html", "/es/paginas-web.html", "serveis", True),
     ("/automatitzacions.html", "/es/automatizaciones.html", "serveis", True),
-    ("/projectes.html", "/es/proyectos.html", None, True),
+    ("/projectes.html", "/es/proyectos.html", "projectes", True),
     ("/sobre-nosaltres.html", "/es/sobre-nosotros.html", "sobre", True),
     ("/contacte.html", "/es/contacto.html", "contacte", True),
     ("/avis-legal.html", "/es/aviso-legal.html", None, False),
@@ -157,7 +157,7 @@ def fitxer(url):
 def capcalera(idioma, seccio, url_altre):
     t = TXT[idioma]
     enllacos = []
-    for clau in ("inici", "serveis", "botiga", "deca", "articles", "sobre", "contacte"):
+    for clau in ("serveis", "projectes", "botiga", "deca", "articles", "sobre", "contacte"):
         href, nom = t[clau]
         actual = ' aria-current="page"' if clau == seccio else ""
         enllacos.append(f'                <a href="{href}"{actual}>{nom}</a>')
