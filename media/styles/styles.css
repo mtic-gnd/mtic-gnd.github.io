@@ -83,10 +83,11 @@ p { max-width: 68ch; }
     border-bottom: 1px solid var(--linia);
 }
 .capcalera .container { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 72px; }
+.marca { flex: none; }
 .marca img { height: 40px; width: auto; }
 .menu { display: flex; align-items: center; gap: .35rem; }
 .menu a {
-    text-decoration: none; color: var(--negre); font-weight: 600;
+    text-decoration: none; color: var(--negre); font-weight: 600; white-space: nowrap;
     padding: .5rem .8rem; border-radius: 8px;
 }
 .menu a:hover { background: var(--superficie); color: var(--negre); }
@@ -378,11 +379,11 @@ p { max-width: 68ch; }
 }
 /* El menú: amb set enllaços, l'idioma i el telèfon, per sota d'uns 1080px ja
    no hi cap en una línia i la capçalera es partia en dues. Llavors, hamburguesa. */
-@media (max-width: 1240px) {
+@media (max-width: 1340px) {
     .menu { gap: .15rem; }
     .menu a { padding: .5rem .6rem; }
 }
-@media (max-width: 1080px) {
+@media (max-width: 1120px) {
     .menu-obre { display: block; }
     .menu {
         display: none; position: absolute; left: 0; right: 0; top: 100%;
