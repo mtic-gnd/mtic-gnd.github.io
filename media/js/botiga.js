@@ -148,7 +148,7 @@
     var TEXTOS = {
         ca: {
             titol: 'La teva comanda', buit: 'Encara no hi has posat res.',
-            demanar: 'Demana-ho per WhatsApp', buidar: 'Buida el carro',
+            demanar: 'Demana-ho per WhatsApp', buidar: 'Buida la cistella',
             treu: 'Treu-ho', tanca: 'Tanca', obre: 'La teva comanda',
             salutacio: 'Hola, aquesta és la comanda que voldria fer:',
             afegit: 'Afegit',
