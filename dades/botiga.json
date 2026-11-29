@@ -87,7 +87,7 @@
  ],
  "count": 79,
  "currency": "EUR",
- "generated_at": "2026-11-28 19:57:13",
+ "generated_at": "2026-11-29 01:38:50",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -3691,8 +3691,8 @@
    "name": "Portàtil Asus VivoBook 15 Intel Core 3 8 GB RAM 256 GB SSD 15,6\" sense sistema operatiu",
    "name_es": "Portátil Asus VivoBook 15 Intel Core 3 8 GB RAM 256 GB SSD 15,6\" sin sistema operativo",
    "offer": false,
-   "price": 381.81,
-   "price_with_vat": 461.99,
+   "price": 397.03,
+   "price_with_vat": 480.41,
    "published_at": "2026-10-20 22:34:46",
    "pvpr": null,
    "pvpr_with_vat": null,
@@ -3701,7 +3701,7 @@
    "summary": "Portàtil Asus de 15,6\" amb Intel Core 3, 8 GB de RAM i SSD de 256 GB, sense sistema operatiu.",
    "summary_es": "Portátil Asus de 15,6\" con Intel Core 3, 8 GB de RAM y SSD de 256 GB, sin sistema operativo.",
    "unit": "u",
-   "updated_at": "2026-11-02 09:58:25",
+   "updated_at": "2026-11-28 20:41:53",
    "vat_pct": 21
   },
   {
