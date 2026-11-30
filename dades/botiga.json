@@ -87,7 +87,7 @@
  ],
  "count": 79,
  "currency": "EUR",
- "generated_at": "2026-11-30 09:32:33",
+ "generated_at": "2026-11-30 23:34:20",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -2866,7 +2866,7 @@
    "vat_pct": 21
   },
   {
-   "availability": "on_order",
+   "availability": "unknown",
    "body": "Els Philips TAUE100 són uns auriculars intraurals amb cable i connector jack de 3,5 mm, compatibles amb mòbils, tauletes, ordinadors i reproductors. Lleugers i còmodes per a l'ús diari. Color negre.",
    "body_es": "Los Philips TAUE100 son unos auriculares intraurals con cable y conector jack de 3,5 mm, compatibles con móviles, tabletas, ordenadores y reproductores. Ligeros y cómodas para el uso diario. Color negro.",
    "brand": "PHILIPS",
@@ -3323,7 +3323,7 @@
    "vat_pct": 21
   },
   {
-   "availability": "on_order",
+   "availability": "unknown",
    "body": "Monitor AOC de 23,8 polzades amb resolució Full HD i funció multimèdia. Una opció senzilla per a l'oficina i per a casa.",
    "body_es": "Monitor AOC de 23,8 pulgadas con resolución Full HD y función multimedia. Una opción sencilla para la oficina y para casa.",
    "brand": "AOC",
