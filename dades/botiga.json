@@ -1,7 +1,7 @@
 {
  "categories": [
   {
-   "count": 10,
+   "count": 9,
    "layout": "page",
    "name": "Accessoris",
    "name_es": "Accesorios",
@@ -50,7 +50,7 @@
    "slug": "ordinadors-sobretaula"
   },
   {
-   "count": 4,
+   "count": 3,
    "layout": "page",
    "name": "Pantalles",
    "name_es": "Pantallas",
@@ -85,9 +85,9 @@
    "slug": "tinta-i-toner"
   }
  ],
- "count": 79,
+ "count": 77,
  "currency": "EUR",
- "generated_at": "2026-12-01 12:50:29",
+ "generated_at": "2026-12-02 11:52:27",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -2866,40 +2866,6 @@
    "vat_pct": 21
   },
   {
-   "availability": "unknown",
-   "body": "Els Philips TAUE100 són uns auriculars intraurals amb cable i connector jack de 3,5 mm, compatibles amb mòbils, tauletes, ordinadors i reproductors. Lleugers i còmodes per a l'ús diari. Color negre.",
-   "body_es": "Los Philips TAUE100 son unos auriculares intraurals con cable y conector jack de 3,5 mm, compatibles con móviles, tabletas, ordenadores y reproductores. Ligeros y cómodas para el uso diario. Color negro.",
-   "brand": "PHILIPS",
-   "category": "accessoris",
-   "ean": "4895229100558",
-   "featured": false,
-   "images": [
-    "/media/botiga/acc-phi-taue100b.jpg",
-    "/media/botiga/acc-phi-taue100b-2.jpg",
-    "/media/botiga/acc-phi-taue100b-3.jpg",
-    "/media/botiga/acc-phi-taue100b-4.jpg",
-    "/media/botiga/acc-phi-taue100b-5.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "TAUE100BK00",
-   "name": "Auriculars amb cable Philips TAUE100 Negres",
-   "name_es": "Auriculares con cable Philips TAUE100 Negros",
-   "offer": false,
-   "price": 7.02,
-   "price_with_vat": 8.49,
-   "published_at": "2026-10-20 22:34:46",
-   "pvpr": null,
-   "pvpr_with_vat": null,
-   "ref": "ACC-PHI-TAUE100B",
-   "slug": "auriculars-amb-cable-philips-taue100-negres",
-   "summary": "Auriculars intraurals Philips amb connector jack de 3,5 mm, lleugers i econòmics.",
-   "summary_es": "Auriculares intraurals Philips con conector jack de 3,5 mm, ligeros y económicos.",
-   "unit": "u",
-   "updated_at": "2026-11-02 09:58:25",
-   "vat_pct": 21
-  },
-  {
    "availability": "on_order",
    "body": "Els Sony MDR-EX15AP són uns auriculars intraurals amb cable, jack de 3,5 mm i micròfon integrat per contestar trucades des del mateix cable. So equilibrat, mida compacta i taps de diverses mides inclosos. Color negre.",
    "body_es": "Los Sony MDR-EX15AP son unos auriculares intraurals con cable, jack de 3,5 mm y micrófono integrado para contestar llamadas desde el mismo cable. Sonido equilibrado, medida compacta y tapones de varias medidas incluidos. Color negro.",
@@ -3320,41 +3286,6 @@
    "summary_es": "Webcam Logitech Brio 105 Full HD 1080p con micrófono, para videotrucades de calidad.",
    "unit": "u",
    "updated_at": "2026-11-02 09:58:25",
-   "vat_pct": 21
-  },
-  {
-   "availability": "unknown",
-   "body": "Monitor AOC de 23,8 polzades amb resolució Full HD i funció multimèdia. Una opció senzilla per a l'oficina i per a casa.",
-   "body_es": "Monitor AOC de 23,8 pulgadas con resolución Full HD y función multimedia. Una opción sencilla para la oficina y para casa.",
-   "brand": "AOC",
-   "category": "pantalles",
-   "ean": "4038986151481",
-   "featured": false,
-   "images": [
-    "/media/botiga/lcd-aoc-24b3ha2.jpg",
-    "/media/botiga/lcd-aoc-24b3ha2-2.jpg",
-    "/media/botiga/lcd-aoc-24b3ha2-3.jpg",
-    "/media/botiga/lcd-aoc-24b3ha2-4.jpg",
-    "/media/botiga/lcd-aoc-24b3ha2-5.jpg",
-    "/media/botiga/lcd-aoc-24b3ha2-6.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "24B3HA2",
-   "name": "Monitor AOC 24B3HA2 de 23,8\" Full HD amb altaveus",
-   "name_es": "Monitor AOC 24B3HA2 de 23,8\" Full HD con altavoces",
-   "offer": false,
-   "price": 73.13,
-   "price_with_vat": 88.49,
-   "published_at": "2026-11-02 09:58:17",
-   "pvpr": null,
-   "pvpr_with_vat": null,
-   "ref": "LCD-AOC-24B3HA2",
-   "slug": "monitor-aoc-24b3ha2-de-23-8-full-hd-amb-altaveus",
-   "summary": "Monitor AOC de 23,8\" Full HD multimèdia, senzill per a casa i oficina.",
-   "summary_es": "Monitor AOC de 23,8\" Full HD multimedia, sencillo para casa y oficina.",
-   "unit": "u",
-   "updated_at": "2026-11-02 10:00:36",
    "vat_pct": 21
   },
   {
