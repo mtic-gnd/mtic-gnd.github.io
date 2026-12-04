@@ -87,7 +87,7 @@
  ],
  "count": 77,
  "currency": "EUR",
- "generated_at": "2026-12-03 14:25:23",
+ "generated_at": "2026-12-04 09:36:53",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -4124,7 +4124,7 @@
    "vat_pct": 21
   },
   {
-   "availability": "on_order",
+   "availability": "unknown",
    "body": "La Samsung Galaxy Tab A11+ té una pantalla d'11 polzades, processador de vuit nuclis, 6 GB de RAM i 128 GB d'emmagatzematge. Perfecta per veure sèries, llegir, estudiar i fer videotrucades. Color gris.",
    "body_es": "La Samsung Galaxy Tab A11+ tiene una pantalla de 11 pulgadas, procesador de ocho núcleos, 6 GB de RAM y 128 GB de almacenamiento. Perfecta para ver series, leer, estudiar y hacer videotrucades. Color gris.",
    "brand": "SAMSUNG",
@@ -4323,7 +4323,7 @@
    "vat_pct": 21
   },
   {
-   "availability": "on_order",
+   "availability": "unknown",
    "body": "Mòbil Xiaomi 17T amb connexió 5G, pantalla AMOLED de 6,59 polzades, 12 GB de RAM i 256 GB d'emmagatzematge. Color blau.",
    "body_es": "Móvil Xiaomi 17T con conexión 5G, pantalla AMOLED de 6,59 pulgadas, 12 GB de RAM y 256 GB de almacenamiento. Color azul.",
    "brand": "XIAOMI",
@@ -4331,12 +4331,7 @@
    "ean": "6932554448097",
    "featured": false,
    "images": [
-    "/media/botiga/tlf-xia-mzb0note.jpg",
-    "/media/botiga/tlf-xia-mzb0note-2.jpg",
-    "/media/botiga/tlf-xia-mzb0note-3.jpg",
-    "/media/botiga/tlf-xia-mzb0note-4.jpg",
-    "/media/botiga/tlf-xia-mzb0note-5.jpg",
-    "/media/botiga/tlf-xia-mzb0note-6.jpg"
+    "/media/botiga/tlf-xia-mzb0note.jpg"
    ],
    "kind": "product",
    "layout": "page",
