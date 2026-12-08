@@ -35,6 +35,14 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
+      # Pillow fa les còpies WebP de les fotos de la botiga. Si falla, la web
+      # es genera igual amb les fotos originals.
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Instal·la Pillow
+        run: python3 -m pip install --quiet pillow || true
+
       - name: Genera les pàgines
         env:
           MTIC_API: ${{ vars.MTIC_API }}
