@@ -173,6 +173,7 @@ p { max-width: 68ch; }
 
 /* Serveis (pàgina): graella */
 .graella-serveis { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.25rem; }
+.graella-serveis.quatre { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
 .servei {
     background: #fff; border: 1px solid var(--linia); border-radius: var(--radi);
     padding: 1.9rem;
