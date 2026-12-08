@@ -71,7 +71,7 @@
    "slug": "teclats-i-ratolins"
   },
   {
-   "count": 9,
+   "count": 8,
    "layout": "page",
    "name": "Telèfons mòbils",
    "name_es": "Teléfonos móviles",
@@ -85,9 +85,9 @@
    "slug": "tinta-i-toner"
   }
  ],
- "count": 77,
+ "count": 76,
  "currency": "EUR",
- "generated_at": "2026-12-08 21:26:28",
+ "generated_at": "2026-12-08 23:08:19",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -4320,36 +4320,6 @@
    "slug": "toner-brother-tn-2420-negre-alta-capacitat",
    "summary": "Tòner original Brother TN-2420 negre d'alta capacitat.",
    "summary_es": "Tóner original Brother TN-2420 negro de alta capacidad.",
-   "unit": "u",
-   "updated_at": "2026-11-02 10:00:36",
-   "vat_pct": 21
-  },
-  {
-   "availability": "unknown",
-   "body": "Mòbil Xiaomi 17T amb connexió 5G, pantalla AMOLED de 6,59 polzades, 12 GB de RAM i 256 GB d'emmagatzematge. Color blau.",
-   "body_es": "Móvil Xiaomi 17T con conexión 5G, pantalla AMOLED de 6,59 pulgadas, 12 GB de RAM y 256 GB de almacenamiento. Color azul.",
-   "brand": "XIAOMI",
-   "category": "telefons-mobils",
-   "ean": "6932554448097",
-   "featured": false,
-   "images": [
-    "/media/botiga/tlf-xia-mzb0note.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "MZB0NOTEU",
-   "name": "Mòbil Xiaomi 17T 12 GB 256 GB 6,59\" 5G Blau",
-   "name_es": "Móvil Xiaomi 17T 12 GB 256 GB 6,59\" 5G Azul",
-   "offer": true,
-   "price": 457.02,
-   "price_with_vat": 552.99,
-   "published_at": "2026-11-02 09:58:17",
-   "pvpr": 619.01,
-   "pvpr_with_vat": 749,
-   "ref": "TLF-XIA-MZB0NOTE",
-   "slug": "mobil-xiaomi-17t-12-gb-256-gb-6-59-5g-blau",
-   "summary": "Smartphone Xiaomi amb 5G, pantalla AMOLED de 6,59\", 12 GB de RAM i 256 GB.",
-   "summary_es": "Smartphone Xiaomi con 5G, pantalla AMOLED de 6,59\", 12 GB de RAM y 256 GB.",
    "unit": "u",
    "updated_at": "2026-11-02 10:00:36",
    "vat_pct": 21
