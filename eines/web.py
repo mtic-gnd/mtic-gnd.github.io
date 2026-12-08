@@ -30,7 +30,7 @@ import sys
 
 ARREL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMINI = "https://mtic.cat"
-VERSIO = "202612081958"
+VERSIO = "202612082130"
 MAPS = "https://www.google.com/maps?cid=5369165064477127583"
 INSTAGRAM = "https://www.instagram.com/mtic.gandesa/"
 TEL = "+34711550872"
@@ -48,6 +48,9 @@ PARELLES = [
     ("/manteniment-informatic.html", "/es/mantenimiento-informatico.html", "serveis", True),
     ("/xarxes-wifi.html", "/es/redes-wifi.html", "serveis", True),
     ("/pagines-web.html", "/es/paginas-web.html", "serveis", True),
+    ("/terra-alta.html", "/es/terra-alta.html", None, True),
+    ("/terres-de-lebre.html", "/es/terres-de-lebre.html", None, True),
+    ("/tarragona.html", "/es/tarragona.html", None, True),
     ("/automatitzacions.html", "/es/automatizaciones.html", "serveis", True),
     ("/projectes.html", "/es/proyectos.html", "projectes", True),
     ("/sobre-nosaltres.html", "/es/sobre-nosotros.html", "sobre", True),
@@ -76,6 +79,7 @@ TXT = {
         "descripcio": "Reparació i venda d'ordinadors, manteniment informàtic i desenvolupament web a Gandesa, la Terra Alta i les Terres de l'Ebre.",
         "contacte_t": "Contacte", "horari": "Dilluns a divendres, 9:00–19:00",
         "taller": "Taller a Gandesa, amb cita prèvia",
+        "zones": ("Zones", [("/terra-alta.html", "Terra Alta"), ("/terres-de-lebre.html", "Terres de l'Ebre"), ("/tarragona.html", "Tarragona")]),
         "serveis_t": "Serveis",
         "serveis_llista": [
             ("/reparacio-ordinadors.html", "Reparació d'ordinadors"),
@@ -104,6 +108,7 @@ TXT = {
         "descripcio": "Computer and laptop repair and sales, IT maintenance and web development in Gandesa, the Terra Alta and the Terres de l'Ebre.",
         "contacte_t": "Contact", "horari": "Monday to Friday, 9:00–19:00",
         "taller": "Workshop in Gandesa, by appointment",
+        "zones": ("Areas", [("/terra-alta.html", "Terra Alta"), ("/terres-de-lebre.html", "Terres de l'Ebre"), ("/tarragona.html", "Tarragona")]),
         "serveis_t": "Services",
         "serveis_llista": [
             ("/es/reparacion-ordenadores.html", "Computer repair"),
@@ -129,6 +134,7 @@ TXT = {
         "descripcio": "Reparación y venta de ordenadores, mantenimiento informático y desarrollo web en Gandesa, la Terra Alta y las Terres de l'Ebre.",
         "contacte_t": "Contacto", "horari": "Lunes a viernes, 9:00–19:00",
         "taller": "Taller en Gandesa, con cita previa",
+        "zones": ("Zonas", [("/es/terra-alta.html", "Terra Alta"), ("/es/terres-de-lebre.html", "Terres de l'Ebre"), ("/es/tarragona.html", "Tarragona")]),
         "serveis_t": "Servicios",
         "serveis_llista": [
             ("/es/reparacion-ordenadores.html", "Reparación de ordenadores"),
@@ -204,6 +210,7 @@ def peu(idioma):
         f'                    <li><a href="mailto:{CORREU}">{CORREU}</a></li>\n'
         f'                    <li>{t["horari"]}</li>\n'
         f'                    <li>{t["taller"]}</li>\n'
+        f'                    <li>{t["zones"][0]}: ' + " · ".join(f'<a href="{h}">{n}</a>' for h, n in t["zones"][1]) + '</li>\n'
         '                </ul>\n'
         '            </div>\n'
         '            <div>\n'

@@ -530,6 +530,67 @@ def baixa_foto(url, nom):
     return f"/media/botiga/{nom}{extensio}"
 
 
+# ------------------------------------------------------------ fotos lleugeres
+
+"""
+Les fotos dels majoristes arriben en JPG de 800×800 o més, i el mòbil se les
+baixava senceres: a la fitxa del cartutx HP 301 la foto tardava 5,6 s a sortir.
+Per cada foto se'n fa una còpia WebP de 400 i una de 800 px a /media/botiga/w/,
+una sola vegada. Si Pillow no hi és, es fa servir l'original i prou.
+"""
+try:
+    from PIL import Image  # noqa: E402
+except ImportError:          # sense Pillow, la web funciona igual amb els JPG
+    Image = None
+
+MIDES_WEBP = (400, 800)
+
+
+def lleugera(foto):
+    """{400: url, 800: url} amb les còpies WebP d'una foto de /media/botiga, o None."""
+    if not Image or not foto or not foto.startswith("/media/botiga/"):
+        return None
+    origen = os.path.join(ARREL, foto.lstrip("/"))
+    if not os.path.isfile(origen):
+        return None
+    base = os.path.splitext(os.path.basename(origen))[0]
+    carpeta = os.path.join(FOTOS, "w")
+    sortida = {}
+    try:
+        imatge = None
+        for mida in MIDES_WEBP:
+            nom = f"{base}-{mida}.webp"
+            desti = os.path.join(carpeta, nom)
+            if not os.path.exists(desti):
+                if imatge is None:
+                    imatge = Image.open(origen)
+                    imatge.load()
+                    if imatge.mode not in ("RGB", "RGBA"):
+                        imatge = imatge.convert("RGBA" if "transparency" in imatge.info else "RGB")
+                os.makedirs(carpeta, exist_ok=True)
+                copia = imatge.copy()
+                copia.thumbnail((mida, mida))
+                copia.save(desti, "WEBP", quality=80, method=5)
+            sortida[mida] = f"/media/botiga/w/{nom}"
+    except (OSError, ValueError):
+        return None          # una foto que no es pot convertir no atura res
+    return sortida
+
+
+def srcset(foto):
+    """Atributs src/srcset per a una foto: WebP si n'hi ha, l'original si no."""
+    w = lleugera(foto)
+    if not w:
+        return f'src="{esc(foto)}"'
+    return f'src="{esc(w[800])}" srcset="{esc(w[400])} 400w, {esc(w[800])} 800w"'
+
+
+def foto_gran(foto):
+    """La millor versió d'una foto per a la vista gran (WebP de 800 si n'hi ha)."""
+    w = lleugera(foto)
+    return w[800] if w else foto
+
+
 # ----------------------------------------------------------------- pàgina
 
 def senyal_comandes():
@@ -689,6 +750,72 @@ def parella_botiga(idioma, cosa, url_altre):
     return {"parella": False, "canonica": url_altre if idioma == "es" else None}
 
 
+def retalla(text, maxim):
+    """Talla un text a `maxim` caràcters per un espai, amb punts suspensius."""
+    text = " ".join((text or "").split())
+    if len(text) <= maxim:
+        return text
+    tall = text[:maxim - 1].rsplit(" ", 1)[0].rstrip(" ,;:.-–·")
+    return tall + "…"
+
+
+def titol_fitxa(idioma, nom):
+    """
+    El títol que surt a Google per a una fitxa: el nom i qui ho ven, en 60
+    caràcters com a molt (Google talla la resta).
+    """
+    for sufix in ((" · Botiga mtic Gandesa", " · mtic") if idioma == "ca"
+                  else (" · Tienda mtic Gandesa", " · mtic")):
+        if len(nom) + len(sufix) <= 60:
+            return nom + sufix
+    return retalla(nom, 60 - len(" · mtic")) + " · mtic"
+
+
+def descripcio_fitxa(idioma, resum, preu=None):
+    """La descripció per a Google: el resum, el preu i com demanar-ho, en 155 caràcters."""
+    if preu is not None:
+        cua = (f" Preu: {euros(preu)} amb IVA. Demana'l al 711 55 08 72." if idioma == "ca"
+               else f" Precio: {euros(preu)} con IVA. Pídelo al 711 55 08 72.")
+    else:
+        cua = " Demana'l al 711 55 08 72." if idioma == "ca" else " Pídelo al 711 55 08 72."
+    resum = " ".join((resum or "").split()).rstrip()
+    if resum and not resum.endswith((".", "!", "?", "…")):
+        resum += "."
+    return retalla(resum, 155 - len(cua)) + cua
+
+
+ARTICLE_RAM = {
+    "ca": "/articles/per-que-ha-pujat-tant-el-preu-de-la-ram-i-que-hi-tenen-a-veure-les-eleccions-del.html",
+    "es": "/es/articulos/por-que-ha-subido-tanto-el-precio-de-la-ram-y-que-tienen-que-ver-las-elecciones.html",
+}
+CATEGORIES_DISCS = {"discs-durs-externs", "discs-ssd"}
+CATEGORIES_RAM = {"discs-ssd", "portatils", "ordinadors-sobretaula"}
+
+
+def crida_producte(idioma, categoria):
+    """
+    Una caixa al peu de la fitxa que porta a la pàgina que respon el dubte
+    d'aquell producte: dels discs, a la recuperació de dades; de portàtils,
+    ordinadors i SSD, a l'article de per què ha pujat la RAM. Va per
+    categoria perquè les fitxes noves la portin soles.
+    """
+    ca = idioma == "ca"
+    trossos = []
+    if categoria in CATEGORIES_DISCS:
+        trossos.append(
+            "Has perdut fitxers d'un disc que ha fallat? Mira la "
+            '<a href="/recuperacio-dades.html">recuperació de dades a Tarragona i les Terres de l\'Ebre</a>.' if ca else
+            "¿Has perdido archivos de un disco que ha fallado? Mira la "
+            '<a href="/es/recuperacion-datos.html">recuperación de datos en Tarragona y las Terres de l\'Ebre</a>.')
+    if categoria in CATEGORIES_RAM and os.path.exists(os.path.join(ARREL, ARTICLE_RAM[idioma].lstrip("/"))):
+        trossos.append(
+            f'Per què costen més ara? <a href="{ARTICLE_RAM[idioma]}">Per què ha pujat tant el preu de la RAM</a>.' if ca else
+            f'¿Por qué cuestan más ahora? <a href="{ARTICLE_RAM[idioma]}">Por qué ha subido tanto el precio de la RAM</a>.')
+    if not trossos:
+        return ""
+    return '<aside class="crida-article"><p>' + " ".join(trossos) + "</p></aside>"
+
+
 def fitxa_producte(idioma, producte, categories, fotos):
     t = T[idioma]
     altre = "es" if idioma == "ca" else "ca"
@@ -703,12 +830,12 @@ def fitxa_producte(idioma, producte, categories, fotos):
         # Totes les fotos tenen miniatura, també la primera: sense ella, un
         # cop en canviaves no hi havia manera de tornar a la d'entrada.
         mines = "" if len(fotos) < 2 else "".join(
-            f'<button type="button" class="mini{" actiu" if n == 0 else ""}" data-foto="{esc(f)}">'
-            f'<img src="{esc(f)}" alt="" loading="lazy" width="64" height="64"></button>'
+            f'<button type="button" class="mini{" actiu" if n == 0 else ""}" data-foto="{esc(foto_gran(f))}">'
+            f'<img {srcset(f)} sizes="64px" alt="" loading="lazy" width="64" height="64"></button>'
             for n, f in enumerate(fotos[:6]))
         galeria = (
             '<figure class="foto-producte">\n'
-            f'                <img id="foto-gran" src="{esc(fotos[0])}" alt="{esc(producte["name"])}" loading="eager">\n'
+            f'                <img id="foto-gran" {srcset(fotos[0])} sizes="(max-width: 760px) 92vw, 480px" alt="{esc(producte["name"])}" width="800" height="800" fetchpriority="high" loading="eager">\n'
             + (f'                <div class="mines">{mines}</div>\n' if mines else "")
             + "            </figure>"
         )
@@ -770,6 +897,7 @@ def fitxa_producte(idioma, producte, categories, fotos):
             </div>
 
             {f'<div class="text-llarg descripcio-producte">{cos_md}</div>' if cos_md else ''}
+            {crida_producte(idioma, producte.get("category"))}
 
             <p class="actualitzat">{t['orientatiu'].format(data=datetime.date.today().strftime('%d/%m/%Y'))}</p>
             <p><a href="{RUTES['botiga'][idioma]}">← {t['tornar']}</a></p>
@@ -782,8 +910,8 @@ def fitxa_producte(idioma, producte, categories, fotos):
     extra = ('    <script type="application/ld+json">\n' + json_ld(schema) + "\n    </script>\n"
              '    <script type="application/ld+json">\n' + json_ld(molles) + "\n    </script>\n")
     return url, pagina(idioma, url, url_altre,
-                       f"{producte['name']} · mtic",
-                       producte.get("summary") or f"{producte['name']}. {t['botiga_descripcio']}",
+                       titol_fitxa(idioma, producte['name']),
+                       descripcio_fitxa(idioma, producte.get("summary") or producte["name"], preu),
                        cos, seccio="botiga", imatge=fotos[0] if fotos else None, dades_extra=extra,
                        **parella_botiga(idioma, producte, url_altre))
 
@@ -844,12 +972,12 @@ def fitxa_familia(idioma, familia, categories, fotos, fotos_per_ref):
     galeria = ""
     if vistes:
         mines = "" if len(vistes) < 2 else "".join(
-            f'<button type="button" class="mini{" actiu" if n == 0 else ""}" data-foto="{esc(f)}">'
-            f'<img src="{esc(f)}" alt="" loading="lazy" width="64" height="64"></button>'
+            f'<button type="button" class="mini{" actiu" if n == 0 else ""}" data-foto="{esc(foto_gran(f))}">'
+            f'<img {srcset(f)} sizes="64px" alt="" loading="lazy" width="64" height="64"></button>'
             for n, f in enumerate(vistes[:8]))
         galeria = (
             '<figure class="foto-producte">\n'
-            f'                <img id="foto-gran" src="{esc(vistes[0])}" alt="{esc(nom)}" loading="eager">\n'
+            f'                <img id="foto-gran" {srcset(vistes[0])} sizes="(max-width: 760px) 92vw, 480px" alt="{esc(nom)}" width="800" height="800" fetchpriority="high" loading="eager">\n'
             + (f'                <div class="mines">{mines}</div>\n' if mines else "")
             + "            </figure>"
         )
@@ -882,7 +1010,7 @@ def fitxa_familia(idioma, familia, categories, fotos, fotos_per_ref):
         if v.get("pvpr_with_vat"):
             dades.append(f'data-v-pvpr="{v["pvpr_with_vat"]:.2f}"')
         if v["_foto"]:
-            dades.append(f'data-v-foto="{esc(v["_foto"])}"')
+            dades.append(f'data-v-foto="{esc(foto_gran(v["_foto"]))}"')
         if n == 0:
             dades.append("selected")
         opcions.append(f'<option {" ".join(dades)}>'
@@ -972,6 +1100,7 @@ def fitxa_familia(idioma, familia, categories, fotos, fotos_per_ref):
             </div>
 
             {f'<div class="text-llarg descripcio-producte">{cos_md}</div>' if cos_md else ''}
+            {crida_producte(idioma, familia.get("category"))}
 
             <p class="actualitzat">{t['orientatiu'].format(data=datetime.date.today().strftime('%d/%m/%Y'))}</p>
             <p><a href="{RUTES['botiga'][idioma]}">← {t['tornar']}</a></p>
@@ -984,8 +1113,8 @@ def fitxa_familia(idioma, familia, categories, fotos, fotos_per_ref):
     extra = ('    <script type="application/ld+json">\n' + json_ld(schema) + "\n    </script>\n"
              '    <script type="application/ld+json">\n' + json_ld(molles) + "\n    </script>\n")
     return url, pagina(idioma, url, url_altre,
-                       f"{nom} · mtic",
-                       familia.get("summary") or f"{nom}. {t['botiga_descripcio']}",
+                       titol_fitxa(idioma, nom),
+                       descripcio_fitxa(idioma, familia.get("summary") or nom),
                        cos, seccio="botiga", imatge=vistes[0] if vistes else None, dades_extra=extra,
                        **parella_botiga(idioma, familia, url_altre))
 
@@ -1034,7 +1163,7 @@ def targeta(idioma, producte, fotos, amb_enllac):
     url = f"{RUTES['botiga'][idioma]}{producte['slug']}.html"
     foto = fotos[0] if fotos else None
     nom = esc(producte["name"])
-    imatge = (f'<img src="{esc(foto)}" alt="{nom}" loading="lazy">' if foto
+    imatge = (f'<img {srcset(foto)} sizes="(max-width: 600px) 46vw, 260px" alt="{nom}" width="400" height="400" loading="lazy" decoding="async">' if foto
               else '<span class="sense-foto" aria-hidden="true"></span>')
     # Per al cercador: el que s'hi busca, tot junt i sense accents dolents
     cerca = esc(f'{producte["name"]} {producte["ref"]} {producte.get("brand") or ""}'.lower())
@@ -1069,7 +1198,7 @@ def targeta_familia(idioma, familia, fotos):
     url = f"{RUTES['botiga'][idioma]}{familia['slug']}.html"
     foto = fotos[0] if fotos else None
     nom = esc(familia["name"])
-    imatge = (f'<img src="{esc(foto)}" alt="{nom}" loading="lazy">' if foto
+    imatge = (f'<img {srcset(foto)} sizes="(max-width: 600px) 46vw, 260px" alt="{nom}" width="400" height="400" loading="lazy" decoding="async">' if foto
               else '<span class="sense-foto" aria-hidden="true"></span>')
 
     # Al cercador s'hi ha de poder trobar per qualsevol de les variants
@@ -1228,7 +1357,8 @@ def fitxa_article(idioma, post):
                         (post["title"], url)])
     extra = ('    <script type="application/ld+json">\n' + json_ld(schema) + "\n    </script>\n"
              '    <script type="application/ld+json">\n' + json_ld(molles) + "\n    </script>\n")
-    return url, pagina(idioma, url, url_altre, f"{post['title']} · mtic", resum, cos,
+    return url, pagina(idioma, url, url_altre, post.get("seo_title") or f"{post['title']} · mtic",
+                       post.get("seo_description") or resum, cos,
                        seccio="articles", imatge=post.get("cover_image"), dades_extra=extra)
 
 
@@ -1269,6 +1399,97 @@ def index_articles(idioma, posts):
 
 
 # ------------------------------------------------------------------ main
+
+RE_REFS = re.compile(r'data-preu-ref="([^"]+)"|<option value="([^"]+)"|"sku": "([^"]+)"')
+
+
+def refs_de(text):
+    return sorted({r for grup in RE_REFS.findall(text) for r in grup if r})
+
+
+def redireccio(idioma, desti, nom_desti):
+    """
+    Una adreça de la botiga que ja no té fitxa.
+
+    GitHub Pages no fa redireccions de servidor: la pàgina vella porta al seu
+    lloc amb un meta refresh a 0, que Google tracta com una redirecció
+    permanent, i no s'indexa. La canònica també apunta al destí.
+    """
+    ca = idioma == "ca"
+    text = (f"Aquest producte ara és a <a href=\"{esc(desti)}\">{esc(nom_desti)}</a>." if ca
+            else f"Este producto ahora está en <a href=\"{esc(desti)}\">{esc(nom_desti)}</a>.")
+    return f"""<!DOCTYPE html>
+<html lang="{idioma}">
+<head>
+    <meta charset="UTF-8">
+    <meta name="robots" content="noindex, follow">
+    <title>{esc(nom_desti)} · mtic</title>
+    <link rel="canonical" href="{DOMINI}{esc(desti)}">
+    <meta http-equiv="refresh" content="0; url={esc(desti)}">
+    <script>location.replace({json.dumps(desti)})</script>
+</head>
+<body>
+    <p>{text}</p>
+</body>
+</html>
+"""
+
+
+def redireccions_botiga(esperades):
+    """
+    Les fitxes que han canviat d'adreça o han plegat no han de donar error.
+
+    Quan l'ERP reanomena un producte, la fitxa canvia d'adreça; quan el
+    retira, desapareix. Les adreces velles continuaven a Google i portaven a
+    un 404. Ara es recorda cada adreça que ha tingut la botiga amb les seves
+    referències (dades/historial-botiga.json):
+      - si la referència continua a la botiga, l'adreça vella porta a la nova;
+      - si no, porta al llistat de la botiga, sense indexar.
+    Torna les adreces de redirecció que ha escrit, perquè no les esborri
+    neteja_orfes.
+    """
+    carpetes = {RUTES["botiga"]["ca"]: "ca", RUTES["botiga"]["es"]: "es"}
+    actuals = {}          # (idioma, ref) -> url
+    refs_per_url = {}
+    noms = {}
+    for url in sorted(esperades):
+        carpeta = url.rsplit("/", 1)[0] + "/"
+        if carpeta not in carpetes:
+            continue
+        cami = os.path.join(ARREL, url.lstrip("/"))
+        if not os.path.exists(cami):
+            continue
+        with open(cami, encoding="utf-8") as f:
+            text = f.read()
+        refs = refs_de(text)
+        refs_per_url[url] = refs
+        titol = re.search(r"<h1[^>]*>(.*?)</h1>", text, re.S)
+        noms[url] = html.unescape(re.sub(r"<[^>]+>", "", titol.group(1))).strip() if titol else url
+        for r in refs:
+            actuals.setdefault((carpetes[carpeta], r), url)
+    if not actuals:
+        return set()      # sense botiga no es toca res: podria ser una resposta buida
+
+    historial = llegeix_json_si_hi_es("historial-botiga.json") or {}
+    historial.update(refs_per_url)
+
+    escrites = set()
+    for url, refs in sorted(historial.items()):
+        if url in esperades:
+            continue
+        idioma = "es" if url.startswith(RUTES["botiga"]["es"]) else "ca"
+        desti = next((actuals[(idioma, r)] for r in refs if (idioma, r) in actuals), None)
+        nom = "la botiga" if idioma == "ca" else "la tienda"
+        if desti:
+            nom = noms.get(desti, nom)
+        else:
+            desti = RUTES["botiga"][idioma]
+        escriu(url, redireccio(idioma, desti, nom))
+        escrites.add(url)
+
+    desa_json("historial-botiga.json", dict(sorted(historial.items())))
+    return escrites
+
 
 def neteja_orfes(esperades):
     """
@@ -1451,6 +1672,7 @@ def main():
             # Un article només en castellà també ha de sortir al sitemap
             pagines.append((None, url))
 
+    esperades |= redireccions_botiga(esperades)
     orfes = neteja_orfes(esperades)
 
     # El sitemap el fa web.py: aquí només se li diu quines pàgines hi ha més

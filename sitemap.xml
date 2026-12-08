@@ -58,6 +58,27 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/pagines-web.html"/>
   </url>
   <url>
+    <loc>https://mtic.cat/terra-alta.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/terra-alta.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mtic.cat/es/terra-alta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/terra-alta.html"/>
+  </url>
+  <url>
+    <loc>https://mtic.cat/terres-de-lebre.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/terres-de-lebre.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mtic.cat/es/terres-de-lebre.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/terres-de-lebre.html"/>
+  </url>
+  <url>
+    <loc>https://mtic.cat/tarragona.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/tarragona.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mtic.cat/es/tarragona.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/tarragona.html"/>
+  </url>
+  <url>
     <loc>https://mtic.cat/automatitzacions.html</loc>
     <lastmod>2026-12-08</lastmod>
     <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/automatitzacions.html"/>
@@ -141,6 +162,27 @@
     <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/pagines-web.html"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://mtic.cat/es/paginas-web.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/pagines-web.html"/>
+  </url>
+  <url>
+    <loc>https://mtic.cat/es/terra-alta.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/terra-alta.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mtic.cat/es/terra-alta.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/terra-alta.html"/>
+  </url>
+  <url>
+    <loc>https://mtic.cat/es/terres-de-lebre.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/terres-de-lebre.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mtic.cat/es/terres-de-lebre.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/terres-de-lebre.html"/>
+  </url>
+  <url>
+    <loc>https://mtic.cat/es/tarragona.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://mtic.cat/tarragona.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://mtic.cat/es/tarragona.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://mtic.cat/tarragona.html"/>
   </url>
   <url>
     <loc>https://mtic.cat/es/automatizaciones.html</loc>

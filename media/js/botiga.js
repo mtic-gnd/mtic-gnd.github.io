@@ -78,6 +78,7 @@
         if (!gran) return;
         document.querySelectorAll('.mini[data-foto]').forEach(function (boto) {
             boto.addEventListener('click', function () {
+                gran.removeAttribute('srcset');
                 gran.src = boto.dataset.foto;
                 document.querySelectorAll('.mini[data-foto]').forEach(function (b) {
                     b.classList.toggle('actiu', b === boto);
@@ -122,6 +123,12 @@
                 repintaLlistat();
             });
         });
+
+        // /botiga/#tinta-i-toner obre la botiga ja filtrada per aquella categoria
+        var desdeAdreca = decodeURIComponent((location.hash || '').slice(1));
+        if (desdeAdreca) {
+            botons.forEach(function (b) { if (b.dataset.filtra === desdeAdreca) b.click(); });
+        }
 
         var cerca = document.querySelector('[data-cerca-botiga]');
         if (cerca) {
@@ -488,6 +495,7 @@
             var ref = opcio.value;
 
             if (gran && d.vFoto) {
+                gran.removeAttribute('srcset');
                 gran.src = d.vFoto;
                 document.querySelectorAll('.mini[data-foto]').forEach(function (b) {
                     b.classList.toggle('actiu', b.dataset.foto === d.vFoto);
