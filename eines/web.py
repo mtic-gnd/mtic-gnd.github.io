@@ -30,7 +30,7 @@ import sys
 
 ARREL = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DOMINI = "https://mtic.cat"
-VERSIO = "202611281730"
+VERSIO = "202612081958"
 MAPS = "https://www.google.com/maps?cid=5369165064477127583"
 INSTAGRAM = "https://www.instagram.com/mtic.gandesa/"
 TEL = "+34711550872"
@@ -252,6 +252,16 @@ def bloc_comu():
     )
 
 
+def bloc_adsense():
+    """Google AdSense: el script d'anuncis automàtics, dins del <head> de totes les pàgines."""
+    return (
+        "<!-- adsense:inici · generat per eines/web.py -->\n"
+        '    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3861551599505519"\n'
+        '     crossorigin="anonymous"></script>\n'
+        "    <!-- adsense:fi -->"
+    )
+
+
 def bloc_idiomes(url_ca, url_es):
     en = (f'    <link rel="alternate" hreflang="en" href="{DOMINI}{ANGLES[url_ca]}">\n'
           if url_ca in ANGLES else "")
@@ -268,6 +278,7 @@ def bloc_idiomes(url_ca, url_es):
 RE_GTAG = re.compile(r'\s*<script async src="https://www\.googletagmanager\.com/gtag/js\?id=[^"]+"></script>\s*<script>.*?</script>', re.S)
 RE_COMU_VELL = re.compile(r'<link rel="icon".*?<script src="/media/js/main\.js[^"]*" defer></script>', re.S)
 RE_COMU = re.compile(r"<!-- comú:inici.*?<!-- comú:fi -->", re.S)
+RE_ADSENSE = re.compile(r"<!-- adsense:inici.*?<!-- adsense:fi -->", re.S)
 RE_IDIOMES = re.compile(r"<!-- idiomes:inici -->.*?<!-- idiomes:fi -->", re.S)
 RE_HREFLANG_VELL = re.compile(r'\n\s*<link rel="alternate" hreflang="[^"]+" href="[^"]+">')
 RE_CANONICAL = re.compile(r'(<link rel="canonical" href="[^"]+">)')
@@ -284,6 +295,11 @@ def actualitza(cami, idioma, seccio, url_altre, parella):
     # Fonts de Google: ara s'allotgen a /media/fonts
     html = re.sub(r'\s*<link rel="preconnect" href="https://fonts\.(googleapis|gstatic)\.com"[^>]*>', "", html)
     html = re.sub(r'\s*<link rel="stylesheet" href="https://fonts\.googleapis\.com/[^"]*">', "", html)
+
+    if RE_ADSENSE.search(html):
+        html = RE_ADSENSE.sub(lambda m: bloc_adsense(), html, count=1)
+    elif '<meta charset="UTF-8">' in html:
+        html = html.replace('<meta charset="UTF-8">', '<meta charset="UTF-8">\n    ' + bloc_adsense(), 1)
 
     if RE_COMU.search(html):
         html = RE_COMU.sub(lambda m: bloc_comu(), html, count=1)
