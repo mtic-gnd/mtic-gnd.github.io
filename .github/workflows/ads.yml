@@ -1,0 +1,41 @@
+name: Actualizar ads.txt
+
+on:
+  schedule:
+    - cron: '15 6 * * *'
+      timezone: 'Europe/Madrid'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-ads:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout del repositorio
+        uses: actions/checkout@v6
+
+      - name: Descargar ads.txt
+        run: |
+          curl -fL --retry 3 \
+            "https://srv.adstxtmanager.com/19390/mtic.cat" \
+            -o ads.txt.tmp
+
+          test -s ads.txt.tmp
+          mv ads.txt.tmp ads.txt
+
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add ads.txt
+
+          if git diff --cached --quiet; then
+            echo "No hay cambios en ads.txt"
+          else
+            git commit -m "chore: actualizar ads.txt"
+            git push
+          fi
