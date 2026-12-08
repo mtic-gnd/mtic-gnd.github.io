@@ -560,6 +560,7 @@ def pagina(idioma, url, url_altre, titol, descripcio, cos, seccio="serveis",
 <html lang="{idioma}">
 <head>
     <meta charset="UTF-8">
+    {web.bloc_adsense()}
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{esc(titol)}</title>
     <meta name="description" content="{esc(descripcio)}">
