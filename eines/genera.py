@@ -559,6 +559,7 @@ def pagina(idioma, url, url_altre, titol, descripcio, cos, seccio="serveis",
     return f"""<!DOCTYPE html>
 <html lang="{idioma}">
 <head>
+    {web.bloc_ezoic()}
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>{esc(titol)}</title>
