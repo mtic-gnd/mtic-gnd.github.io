@@ -87,7 +87,7 @@
  ],
  "count": 76,
  "currency": "EUR",
- "generated_at": "2026-12-11 21:52:38",
+ "generated_at": "2026-12-12 12:05:46",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -1863,7 +1863,8 @@
       "/media/botiga/ssd-kin-snv3s100.jpg",
       "/media/botiga/ssd-kin-snv3s100-2.jpg",
       "/media/botiga/ssd-kin-snv3s100-3.jpg",
-      "/media/botiga/ssd-kin-snv3s100-4.jpg"
+      "/media/botiga/ssd-kin-snv3s100-4.jpg",
+      "/media/botiga/ssd-kin-snv3s100-5.jpg"
      ],
      "kind": "product",
      "layout": "page",
@@ -2876,7 +2877,9 @@
    "ean": "4905524931235",
    "featured": false,
    "images": [
-    "/media/botiga/acc-son-mdrex15a.jpg"
+    "/media/botiga/acc-son-mdrex15a.jpg",
+    "/media/botiga/acc-son-mdrex15a-2.jpg",
+    "/media/botiga/acc-son-mdrex15a-3.jpg"
    ],
    "kind": "product",
    "layout": "page",
