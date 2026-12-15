@@ -1306,6 +1306,9 @@ def fitxa_article(idioma, post):
                  if post.get("translation") else None)
 
     cos_html = markdown.a_html(post.get("body_md") or "")
+    if idioma == "es":
+        # DeCA mtic té la versió castellana a /es; l'arrel és la catalana
+        cos_html = re.sub(r'href="https://deca\.mtic\.cat/?"', 'href="https://deca.mtic.cat/es"', cos_html)
     resum = post.get("summary") or markdown.nomes_text(post.get("body_md") or "", 160)
     data = (post.get("published_at") or "")[:10]
 

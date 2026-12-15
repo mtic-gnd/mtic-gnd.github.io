@@ -100,7 +100,7 @@ TXT = {
     # que un estranger entén més fàcilment.
     "en": {
         "inici": ("/en/", "Home"), "serveis": ("/es/servicios.html", "Services"),
-        "botiga": ("/es/tienda/", "Shop"), "deca": ("https://deca.mtic.cat", "DeCA"),
+        "botiga": ("/es/tienda/", "Shop"), "deca": ("https://deca.mtic.cat/es", "DeCA"),
         "articles": ("/es/articulos/", "Articles"),
         "sobre": ("/es/sobre-nosotros.html", "About"), "projectes": ("/es/proyectos.html", "Projects"), "contacte": ("/es/contacto.html", "Contact"),
         "altre_idioma": ("ca", "Català"), "marca_aria": "mtic, go to home page",
@@ -126,7 +126,7 @@ TXT = {
     },
     "es": {
         "inici": ("/es/", "Inicio"), "serveis": ("/es/servicios.html", "Servicios"),
-        "botiga": ("/es/tienda/", "Tienda"), "deca": ("https://deca.mtic.cat", "DeCA"),
+        "botiga": ("/es/tienda/", "Tienda"), "deca": ("https://deca.mtic.cat/es", "DeCA"),
         "articles": ("/es/articulos/", "Artículos"),
         "sobre": ("/es/sobre-nosotros.html", "Sobre nosotros"), "projectes": ("/es/proyectos.html", "Proyectos"), "contacte": ("/es/contacto.html", "Contacto"),
         "altre_idioma": ("ca", "Català"), "marca_aria": "mtic, ir al inicio",
