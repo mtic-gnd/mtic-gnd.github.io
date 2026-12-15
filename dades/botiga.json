@@ -87,7 +87,7 @@
  ],
  "count": 76,
  "currency": "EUR",
- "generated_at": "2026-12-15 06:06:59",
+ "generated_at": "2026-12-15 20:35:10",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -4084,7 +4084,7 @@
    "vat_pct": 21
   },
   {
-   "availability": "on_order",
+   "availability": "unknown",
    "body": "El Xiaomi Redmi A7 Pro és un mòbil econòmic amb pantalla de 6,9 polzades, 4 GB de RAM i 64 GB d'emmagatzematge. Ideal com a primer mòbil o per a qui vol un telèfon senzill per a trucades, missatges i xarxes socials. Color negre.",
    "body_es": "El Xiaomi Redmi A7 Pro es un móvil económico con pantalla de 6,9 pulgadas, 4 GB de RAM y 64 GB de almacenamiento. Ideal como primero móvil o para quien quiere un teléfono sencillo para llamadas, mensajes y redes sociales. Color negro.",
    "brand": "XIAOMI",
@@ -4092,12 +4092,7 @@
    "ean": "6932554493271",
    "featured": false,
    "images": [
-    "/media/botiga/tlf-xia-mzb0n5ue.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-2.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-3.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-4.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-5.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-6.jpg"
+    "/media/botiga/tlf-xia-mzb0n5ue.jpg"
    ],
    "kind": "product",
    "layout": "page",
