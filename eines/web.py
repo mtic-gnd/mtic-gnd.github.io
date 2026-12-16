@@ -61,7 +61,7 @@ PARELLES = [
     ("/termes.html", "/es/terminos.html", None, False),
 ]
 # Pàgines sense parella
-SOLES = [("/404.html", "ca", None)]
+SOLES = [("/404.html", "ca", None), ("/acces-denegat.html", "ca", None)]
 # Pàgines en anglès: (url, parella ca/es de la qual són la versió anglesa)
 ANGLES = {"/": "/en/"}
 
