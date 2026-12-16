@@ -452,6 +452,7 @@ def llegeix_json(nom):
 
 def escriu(url, html_text):
     """Escriu la pàgina i diu si ha canviat."""
+    html_text = web.neteja_enllacos(html_text)
     cami = web.fitxer(url)
     os.makedirs(os.path.dirname(cami), exist_ok=True)
     if os.path.exists(cami):

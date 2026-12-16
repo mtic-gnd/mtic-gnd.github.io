@@ -10,7 +10,7 @@
     var T = EN ? {
         avis: "We use Google Analytics cookies to see how the website is used and improve it. They are only turned on if you accept them.",
         mesInfo: "More information",
-        urlCookies: "/es/cookies.html",
+        urlCookies: "/es/cookies",
         acceptar: "Accept",
         rebutjar: "Reject",
         etiqueta: "Cookie notice",
@@ -21,7 +21,7 @@
     } : ES ? {
         avis: "Usamos cookies de Google Analytics para saber cómo se usa la web y mejorarla. Solo se activan si las aceptas.",
         mesInfo: "Más información",
-        urlCookies: "/es/cookies.html",
+        urlCookies: "/es/cookies",
         acceptar: "Aceptar",
         rebutjar: "Rechazar",
         etiqueta: "Aviso de cookies",
@@ -32,7 +32,7 @@
     } : {
         avis: "Fem servir galetes de Google Analytics per saber com s'utilitza la web i millorar-la. Només s'activen si les acceptes.",
         mesInfo: "Més informació",
-        urlCookies: "/cookies.html",
+        urlCookies: "/cookies",
         acceptar: "Accepto",
         rebutjar: "Rebutjo",
         etiqueta: "Avís de galetes",

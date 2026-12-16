@@ -41,27 +41,27 @@ CORREU = "info@mtic.cat"
 # (url català, url castellà, secció del menú, indexable)
 PARELLES = [
     ("/", "/es/", "inici", True),
-    ("/serveis.html", "/es/servicios.html", "serveis", True),
-    ("/reparacio-ordinadors.html", "/es/reparacion-ordenadores.html", "serveis", True),
-    ("/recuperacio-dades.html", "/es/recuperacion-datos.html", "serveis", True),
-    ("/venda-ordinadors.html", "/es/venta-ordenadores.html", "serveis", True),
-    ("/manteniment-informatic.html", "/es/mantenimiento-informatico.html", "serveis", True),
-    ("/xarxes-wifi.html", "/es/redes-wifi.html", "serveis", True),
-    ("/pagines-web.html", "/es/paginas-web.html", "serveis", True),
-    ("/terra-alta.html", "/es/terra-alta.html", None, True),
-    ("/terres-de-lebre.html", "/es/terres-de-lebre.html", None, True),
-    ("/tarragona.html", "/es/tarragona.html", None, True),
-    ("/automatitzacions.html", "/es/automatizaciones.html", "serveis", True),
-    ("/projectes.html", "/es/proyectos.html", "projectes", True),
-    ("/sobre-nosaltres.html", "/es/sobre-nosotros.html", "sobre", True),
-    ("/contacte.html", "/es/contacto.html", "contacte", True),
-    ("/avis-legal.html", "/es/aviso-legal.html", None, False),
-    ("/privacitat.html", "/es/privacidad.html", None, False),
-    ("/cookies.html", "/es/cookies.html", None, False),
-    ("/termes.html", "/es/terminos.html", None, False),
+    ("/serveis", "/es/servicios", "serveis", True),
+    ("/reparacio-ordinadors", "/es/reparacion-ordenadores", "serveis", True),
+    ("/recuperacio-dades", "/es/recuperacion-datos", "serveis", True),
+    ("/venda-ordinadors", "/es/venta-ordenadores", "serveis", True),
+    ("/manteniment-informatic", "/es/mantenimiento-informatico", "serveis", True),
+    ("/xarxes-wifi", "/es/redes-wifi", "serveis", True),
+    ("/pagines-web", "/es/paginas-web", "serveis", True),
+    ("/terra-alta", "/es/terra-alta", None, True),
+    ("/terres-de-lebre", "/es/terres-de-lebre", None, True),
+    ("/tarragona", "/es/tarragona", None, True),
+    ("/automatitzacions", "/es/automatizaciones", "serveis", True),
+    ("/projectes", "/es/proyectos", "projectes", True),
+    ("/sobre-nosaltres", "/es/sobre-nosotros", "sobre", True),
+    ("/contacte", "/es/contacto", "contacte", True),
+    ("/avis-legal", "/es/aviso-legal", None, False),
+    ("/privacitat", "/es/privacidad", None, False),
+    ("/cookies", "/es/cookies", None, False),
+    ("/termes", "/es/terminos", None, False),
 ]
 # Pàgines sense parella
-SOLES = [("/404.html", "ca", None), ("/acces-denegat.html", "ca", None)]
+SOLES = [("/404", "ca", None), ("/acces-denegat", "ca", None)]
 # Pàgines en anglès: (url, parella ca/es de la qual són la versió anglesa)
 ANGLES = {"/": "/en/"}
 
@@ -70,94 +70,134 @@ ICONA_MENU = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-
 
 TXT = {
     "ca": {
-        "inici": ("/", "Inici"), "serveis": ("/serveis.html", "Serveis"),
+        "inici": ("/", "Inici"), "serveis": ("/serveis", "Serveis"),
         "botiga": ("/botiga/", "Botiga"), "deca": ("https://deca.mtic.cat", "DeCA"),
         "articles": ("/articles/", "Articles"),
-        "sobre": ("/sobre-nosaltres.html", "Sobre nosaltres"), "projectes": ("/projectes.html", "Projectes"), "contacte": ("/contacte.html", "Contacte"),
+        "sobre": ("/sobre-nosaltres", "Sobre nosaltres"), "projectes": ("/projectes", "Projectes"), "contacte": ("/contacte", "Contacte"),
         "altre_idioma": ("es", "Castellano"), "marca_aria": "mtic, anar a l'inici",
         "obre_menu": "Obre el menú", "nav_aria": "Navegació principal",
         "descripcio": "Reparació i venda d'ordinadors, manteniment informàtic i desenvolupament web a Gandesa, la Terra Alta i les Terres de l'Ebre.",
         "contacte_t": "Contacte", "horari": "Dilluns a divendres, 9:00–19:00",
         "taller": "Taller a Gandesa, amb cita prèvia",
-        "zones": ("Zones", [("/terra-alta.html", "Terra Alta"), ("/terres-de-lebre.html", "Terres de l'Ebre"), ("/tarragona.html", "Tarragona")]),
+        "zones": ("Zones", [("/terra-alta", "Terra Alta"), ("/terres-de-lebre", "Terres de l'Ebre"), ("/tarragona", "Tarragona")]),
         "serveis_t": "Serveis",
         "serveis_llista": [
-            ("/reparacio-ordinadors.html", "Reparació d'ordinadors"),
-            ("/recuperacio-dades.html", "Recuperació de dades"),
-            ("/venda-ordinadors.html", "Venda d'ordinadors"),
-            ("/manteniment-informatic.html", "Manteniment informàtic"),
-            ("/xarxes-wifi.html", "Xarxes i WiFi"),
-            ("/pagines-web.html", "Pàgines web"),
-            ("/automatitzacions.html", "Automatitzacions"),
+            ("/reparacio-ordinadors", "Reparació d'ordinadors"),
+            ("/recuperacio-dades", "Recuperació de dades"),
+            ("/venda-ordinadors", "Venda d'ordinadors"),
+            ("/manteniment-informatic", "Manteniment informàtic"),
+            ("/xarxes-wifi", "Xarxes i WiFi"),
+            ("/pagines-web", "Pàgines web"),
+            ("/automatitzacions", "Automatitzacions"),
         ],
         "fitxa": "Fitxa de Google", "drets": "mtic, Serveis Informàtics i Digitals. Gandesa, Tarragona.",
-        "legal": [("/avis-legal.html", "Avís legal"), ("/privacitat.html", "Privacitat"),
-                  ("/cookies.html", "Galetes"), ("/termes.html", "Termes i condicions")],
+        "legal": [("/avis-legal", "Avís legal"), ("/privacitat", "Privacitat"),
+                  ("/cookies", "Galetes"), ("/termes", "Termes i condicions")],
         "config_cookies": "Configura les galetes",
     },
     # Una sola pàgina en anglès (/en/), per a qui busca «computer repair» a
     # prop: els enllaços de dins van a les pàgines en castellà, que són les
     # que un estranger entén més fàcilment.
     "en": {
-        "inici": ("/en/", "Home"), "serveis": ("/es/servicios.html", "Services"),
+        "inici": ("/en/", "Home"), "serveis": ("/es/servicios", "Services"),
         "botiga": ("/es/tienda/", "Shop"), "deca": ("https://deca.mtic.cat/es", "DeCA"),
         "articles": ("/es/articulos/", "Articles"),
-        "sobre": ("/es/sobre-nosotros.html", "About"), "projectes": ("/es/proyectos.html", "Projects"), "contacte": ("/es/contacto.html", "Contact"),
+        "sobre": ("/es/sobre-nosotros", "About"), "projectes": ("/es/proyectos", "Projects"), "contacte": ("/es/contacto", "Contact"),
         "altre_idioma": ("ca", "Català"), "marca_aria": "mtic, go to home page",
         "obre_menu": "Open menu", "nav_aria": "Main navigation",
         "descripcio": "Computer and laptop repair and sales, IT maintenance and web development in Gandesa, the Terra Alta and the Terres de l'Ebre.",
         "contacte_t": "Contact", "horari": "Monday to Friday, 9:00–19:00",
         "taller": "Workshop in Gandesa, by appointment",
-        "zones": ("Areas", [("/terra-alta.html", "Terra Alta"), ("/terres-de-lebre.html", "Terres de l'Ebre"), ("/tarragona.html", "Tarragona")]),
+        "zones": ("Areas", [("/terra-alta", "Terra Alta"), ("/terres-de-lebre", "Terres de l'Ebre"), ("/tarragona", "Tarragona")]),
         "serveis_t": "Services",
         "serveis_llista": [
-            ("/es/reparacion-ordenadores.html", "Computer repair"),
-            ("/es/recuperacion-datos.html", "Data recovery"),
-            ("/es/venta-ordenadores.html", "Computer sales"),
-            ("/es/mantenimiento-informatico.html", "IT maintenance"),
-            ("/es/redes-wifi.html", "Networks and WiFi"),
-            ("/es/paginas-web.html", "Websites"),
-            ("/es/automatizaciones.html", "Business automation"),
+            ("/es/reparacion-ordenadores", "Computer repair"),
+            ("/es/recuperacion-datos", "Data recovery"),
+            ("/es/venta-ordenadores", "Computer sales"),
+            ("/es/mantenimiento-informatico", "IT maintenance"),
+            ("/es/redes-wifi", "Networks and WiFi"),
+            ("/es/paginas-web", "Websites"),
+            ("/es/automatizaciones", "Business automation"),
         ],
         "fitxa": "Google listing", "drets": "mtic, Serveis Informàtics i Digitals. Gandesa, Tarragona, Spain.",
-        "legal": [("/es/aviso-legal.html", "Legal notice"), ("/es/privacidad.html", "Privacy"),
-                  ("/es/cookies.html", "Cookies"), ("/es/terminos.html", "Terms")],
+        "legal": [("/es/aviso-legal", "Legal notice"), ("/es/privacidad", "Privacy"),
+                  ("/es/cookies", "Cookies"), ("/es/terminos", "Terms")],
         "config_cookies": "Cookie settings",
     },
     "es": {
-        "inici": ("/es/", "Inicio"), "serveis": ("/es/servicios.html", "Servicios"),
+        "inici": ("/es/", "Inicio"), "serveis": ("/es/servicios", "Servicios"),
         "botiga": ("/es/tienda/", "Tienda"), "deca": ("https://deca.mtic.cat/es", "DeCA"),
         "articles": ("/es/articulos/", "Artículos"),
-        "sobre": ("/es/sobre-nosotros.html", "Sobre nosotros"), "projectes": ("/es/proyectos.html", "Proyectos"), "contacte": ("/es/contacto.html", "Contacto"),
+        "sobre": ("/es/sobre-nosotros", "Sobre nosotros"), "projectes": ("/es/proyectos", "Proyectos"), "contacte": ("/es/contacto", "Contacto"),
         "altre_idioma": ("ca", "Català"), "marca_aria": "mtic, ir al inicio",
         "obre_menu": "Abrir el menú", "nav_aria": "Navegación principal",
         "descripcio": "Reparación y venta de ordenadores, mantenimiento informático y desarrollo web en Gandesa, la Terra Alta y las Terres de l'Ebre.",
         "contacte_t": "Contacto", "horari": "Lunes a viernes, 9:00–19:00",
         "taller": "Taller en Gandesa, con cita previa",
-        "zones": ("Zonas", [("/es/terra-alta.html", "Terra Alta"), ("/es/terres-de-lebre.html", "Terres de l'Ebre"), ("/es/tarragona.html", "Tarragona")]),
+        "zones": ("Zonas", [("/es/terra-alta", "Terra Alta"), ("/es/terres-de-lebre", "Terres de l'Ebre"), ("/es/tarragona", "Tarragona")]),
         "serveis_t": "Servicios",
         "serveis_llista": [
-            ("/es/reparacion-ordenadores.html", "Reparación de ordenadores"),
-            ("/es/recuperacion-datos.html", "Recuperación de datos"),
-            ("/es/venta-ordenadores.html", "Venta de ordenadores"),
-            ("/es/mantenimiento-informatico.html", "Mantenimiento informático"),
-            ("/es/redes-wifi.html", "Redes y WiFi"),
-            ("/es/paginas-web.html", "Páginas web"),
-            ("/es/automatizaciones.html", "Automatizaciones"),
+            ("/es/reparacion-ordenadores", "Reparación de ordenadores"),
+            ("/es/recuperacion-datos", "Recuperación de datos"),
+            ("/es/venta-ordenadores", "Venta de ordenadores"),
+            ("/es/mantenimiento-informatico", "Mantenimiento informático"),
+            ("/es/redes-wifi", "Redes y WiFi"),
+            ("/es/paginas-web", "Páginas web"),
+            ("/es/automatizaciones", "Automatizaciones"),
         ],
         "fitxa": "Ficha de Google", "drets": "mtic, Serveis Informàtics i Digitals. Gandesa, Tarragona.",
-        "legal": [("/es/aviso-legal.html", "Aviso legal"), ("/es/privacidad.html", "Privacidad"),
-                  ("/es/cookies.html", "Cookies"), ("/es/terminos.html", "Términos y condiciones")],
+        "legal": [("/es/aviso-legal", "Aviso legal"), ("/es/privacidad", "Privacidad"),
+                  ("/es/cookies", "Cookies"), ("/es/terminos", "Términos y condiciones")],
         "config_cookies": "Configurar cookies",
     },
 }
 
 
 def fitxer(url):
-    """URL pública -> camí del fitxer al repositori."""
+    """URL pública -> camí del fitxer al repositori. Accepta /pagina i /pagina.html."""
     if url.endswith("/"):
         return os.path.join(ARREL, url.lstrip("/"), "index.html")
+    if "." not in url.rsplit("/", 1)[-1]:
+        url += ".html"
     return os.path.join(ARREL, url.lstrip("/"))
+
+
+# Enllaços interns sense «.html»: /serveis.html -> /serveis, /es/index.html -> /es/.
+# GitHub Pages serveix /serveis a partir de serveis.html.
+RE_ENLLAC_HTML = re.compile(r'(?<=["\'(=>])((?:https://mtic\.cat)?/(?!/)[^"\'()\s<>#?]*?)\.html(?=[#?"\'()<\s])')
+
+
+def neta(url):
+    """Treu el «.html» d'una URL interna."""
+    return RE_ENLLAC_HTML.sub(_sense_html, '"' + url + '"')[1:-1] if url else url
+
+
+def _sense_html(m):
+    cami = m.group(1)
+    return cami[:-len("index")] if cami.endswith("/index") else cami
+
+
+def neteja_enllacos(html):
+    return RE_ENLLAC_HTML.sub(_sense_html, html)
+
+
+def neteja_tot():
+    """Passa neteja_enllacos per totes les pàgines del repositori."""
+    canvis = []
+    for arrel, dirs, fitxers in os.walk(ARREL):
+        dirs[:] = [d for d in dirs if not d.startswith(".")]
+        for nom in fitxers:
+            if not nom.endswith(".html"):
+                continue
+            cami = os.path.join(arrel, nom)
+            with open(cami, encoding="utf-8") as f:
+                html = f.read()
+            nou = neteja_enllacos(html)
+            if nou != html:
+                with open(cami, "w", encoding="utf-8") as f:
+                    f.write(nou)
+                canvis.append(os.path.relpath(cami, ARREL))
+    return canvis
 
 
 def capcalera(idioma, seccio, url_altre):
@@ -368,6 +408,7 @@ def pagines_generades():
 
 
 def entrada_sitemap(url, ca, es):
+    url, ca, es = neta(url), neta(ca), neta(es)
     linies = ["  <url>",
               f"    <loc>{DOMINI}{url}</loc>",
               f"    <lastmod>{data_modificacio(fitxer(url))}</lastmod>"]
@@ -423,6 +464,7 @@ def main():
         altre = "/es/" if idioma == "ca" else "/"
         if actualitza(cami, idioma, seccio, altre, None):
             canvis.append(os.path.relpath(cami, ARREL))
+    canvis += [c for c in neteja_tot() if c not in canvis]
     sitemap()
     print(f"{len(canvis)} pàgines actualitzades; sitemap.xml regenerat.")
     for c in canvis:
