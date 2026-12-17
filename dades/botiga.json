@@ -87,7 +87,7 @@
  ],
  "count": 76,
  "currency": "EUR",
- "generated_at": "2026-12-17 17:34:09",
+ "generated_at": "2026-12-17 22:13:01",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -639,7 +639,7 @@
    "updated_at": "2026-10-20 23:08:36",
    "variants": [
     {
-     "availability": "on_order",
+     "availability": "unknown",
      "body": "Cable Vention amb connector USB-A a un extrem i USB-C a l'altre, per carregar i passar dades de mòbils, tauletes, auriculars i altres dispositius USB-C. Transferència USB 2.0 de fins a 480 Mbps. Longitud d'1 metre. Color negre.",
      "brand": "VENTION",
      "category": "cables",
