@@ -1,14 +1,14 @@
 {
  "categories": [
   {
-   "count": 9,
+   "count": 8,
    "layout": "page",
    "name": "Accessoris",
    "name_es": "Accesorios",
    "slug": "accessoris"
   },
   {
-   "count": 11,
+   "count": 10,
    "layout": "page",
    "name": "Cables",
    "name_es": "Cables",
@@ -43,7 +43,7 @@
    "slug": "impressores"
   },
   {
-   "count": 5,
+   "count": 3,
    "layout": "page",
    "name": "Ordinadors sobretaula",
    "name_es": "Ordenadores sobremesa",
@@ -57,7 +57,7 @@
    "slug": "pantalles"
   },
   {
-   "count": 9,
+   "count": 8,
    "layout": "page",
    "name": "Portàtils",
    "name_es": "Portátiles",
@@ -71,7 +71,7 @@
    "slug": "teclats-i-ratolins"
   },
   {
-   "count": 8,
+   "count": 6,
    "layout": "page",
    "name": "Telèfons mòbils",
    "name_es": "Teléfonos móviles",
@@ -85,9 +85,9 @@
    "slug": "tinta-i-toner"
   }
  ],
- "count": 76,
+ "count": 69,
  "currency": "EUR",
- "generated_at": "2026-12-18 07:35:00",
+ "generated_at": "2026-12-18 11:30:24",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -613,61 +613,6 @@
      "updated_at": "2026-11-02 09:58:25",
      "variant": "2 m",
      "variant_es": "2 m",
-     "vat_pct": 21
-    }
-   ]
-  },
-  {
-   "body": "Cables Vention d'1 metre per carregar i passar dades de mòbils, tauletes, auriculars i altres dispositius USB-C. Tria el connector de l'altre extrem segons el carregador o l'ordinador: **USB-A** (el clàssic) o **USB-C** (fins a 60 W).",
-   "body_es": "Cables Vention de 1 metro para cargar y pasar datos de móviles, tabletas, auriculares y otros dispositivos USB-C. Elige el conector del otro extremo según el cargador o el ordenador: **USB-A** (el clásico) o **USB-C** (hasta 60 W).",
-   "brand": "VENTION",
-   "category": "cables",
-   "featured": false,
-   "images": [
-    "/media/botiga/net-ven-cthbf.jpg",
-    "/media/botiga/net-ven-cthbf-2.jpg",
-    "/media/botiga/net-ven-cthbf-3.jpg"
-   ],
-   "name": "Cable USB-C Vention",
-   "name_es": "Cable USB-C Vention",
-   "offer": false,
-   "price_from": 2.47,
-   "price_from_with_vat": 2.99,
-   "slug": "cable-usb-c-vention",
-   "summary": "Cables de càrrega i dades USB-C Vention d'1 metre, amb connector USB-A o USB-C.",
-   "summary_es": "Cables de carga y datos USB-C Vention de 1 metro, con conector USB-A o USB-C.",
-   "updated_at": "2026-10-20 23:08:36",
-   "variants": [
-    {
-     "availability": "unknown",
-     "body": "Cable Vention amb connector USB-A a un extrem i USB-C a l'altre, per carregar i passar dades de mòbils, tauletes, auriculars i altres dispositius USB-C. Transferència USB 2.0 de fins a 480 Mbps. Longitud d'1 metre. Color negre.",
-     "brand": "VENTION",
-     "category": "cables",
-     "ean": "6922794767478",
-     "featured": false,
-     "images": [
-      "/media/botiga/net-ven-cthbf.jpg",
-      "/media/botiga/net-ven-cthbf-2.jpg",
-      "/media/botiga/net-ven-cthbf-3.jpg"
-     ],
-     "kind": "product",
-     "layout": "page",
-     "model": "CTHBF",
-     "name": "Cable USB-A a USB-C Vention 1 m",
-     "name_es": "Cable USB-A a USB-C Vention 1 m",
-     "offer": false,
-     "price": 2.47,
-     "price_with_vat": 2.99,
-     "published_at": "2026-10-20 22:34:46",
-     "pvpr": null,
-     "pvpr_with_vat": null,
-     "ref": "NET-VEN-CTHBF",
-     "slug": "cable-usb-a-a-usb-c-vention-1-m",
-     "summary": "Cable de càrrega i dades USB-A a USB-C Vention d'1 metre.",
-     "unit": "u",
-     "updated_at": "2026-10-26 17:47:48",
-     "variant": "USB-A a USB-C",
-     "variant_es": "USB-A a USB-C",
      "vat_pct": 21
     }
    ]
@@ -2800,41 +2745,6 @@
   },
   {
    "availability": "on_order",
-   "body": "Els Vention Echo Lite E11 són uns auriculars Bluetooth totalment sense fil amb estoig de càrrega, ideals per al dia a dia. Fins a 6 hores d'autonomia per càrrega, emparellament senzill amb el mòbil i disseny lleuger. Color blanc.",
-   "body_es": "Los Vention Echo Lite E11 son unos auriculares Bluetooth totalmente inalámbrico con estuche de carga, ideales para el día a día. Hasta 6 horas de autonomía por carga, emparellament sencillo con el móvil y diseño ligero. Color blanco.",
-   "brand": "VENTION",
-   "category": "accessoris",
-   "ean": "6922794790186",
-   "featured": false,
-   "images": [
-    "/media/botiga/acc-ven-nbvw0.jpg",
-    "/media/botiga/acc-ven-nbvw0-2.jpg",
-    "/media/botiga/acc-ven-nbvw0-3.jpg",
-    "/media/botiga/acc-ven-nbvw0-4.jpg",
-    "/media/botiga/acc-ven-nbvw0-5.jpg",
-    "/media/botiga/acc-ven-nbvw0-6.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "NBVW0",
-   "name": "Auriculars Bluetooth Vention Echo Lite E11 Blancs",
-   "name_es": "Auriculares Bluetooth Vention Echo Lite E11 Blancos",
-   "offer": false,
-   "price": 14.04,
-   "price_with_vat": 16.99,
-   "published_at": "2026-10-20 22:34:46",
-   "pvpr": null,
-   "pvpr_with_vat": null,
-   "ref": "ACC-VEN-NBVW0",
-   "slug": "auriculars-bluetooth-vention-echo-lite-e11-blancs",
-   "summary": "Auriculars sense fil Vention amb estoig de càrrega i fins a 6 hores d'autonomia.",
-   "summary_es": "Auriculares inalámbrico Vention con estuche de carga y hasta 6 horas de autonomía.",
-   "unit": "u",
-   "updated_at": "2026-11-02 09:58:25",
-   "vat_pct": 21
-  },
-  {
-   "availability": "on_order",
    "body": "Els ZTE Buds 2 són uns auriculars intraurals totalment sense fil amb connexió Bluetooth i estoig de càrrega. Ofereixen fins a 5 hores d'autonomia per càrrega i són lleugers i còmodes per a música, trucades i esport. Color negre.",
    "body_es": "Los ZTE Buds 2 son unos auriculares intraurals totalmente inalámbrico con conexión Bluetooth y estuche de carga. Ofrecen hasta 5 horas de autonomía por carga y son ligeros y cómodas para música, llamadas y deporte. Color negro.",
    "brand": "ZTE",
@@ -2898,36 +2808,6 @@
    "summary_es": "Auriculares intraurals Sony con micrófono y jack de 3,5 mm para música y llamadas.",
    "unit": "u",
    "updated_at": "2026-10-26 17:47:48",
-   "vat_pct": 21
-  },
-  {
-   "availability": "unknown",
-   "body": "Portàtil Chromebook Asus Plus CX34 de 14\" amb processador Intel Core 3 100U, 8 GB de RAM i 256 GB d'emmagatzematge. Funciona amb Chrome OS, pensat per a navegar, estudiar i treballar al núvol.",
-   "body_es": "Portátil Chromebook Asus Plus CX34 de 14\" con procesador Intel Core 3 100U, 8 GB de RAM y 256 GB de almacenamiento. Funciona con Chrome OS, pensado para navegar, estudiar y trabajar a la nube.",
-   "brand": "ASUS",
-   "category": "portatils",
-   "ean": "4711636483865",
-   "featured": false,
-   "images": [
-    "/media/botiga/por-asu-90nx07p1.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "90NX07P1M01US0",
-   "name": "Portàtil Chromebook Asus CX34 Intel Core 3 8 GB RAM 256 GB 14\" Chrome OS",
-   "name_es": "Portátil Chromebook Asus CX34 Intel Core 3 8 GB RAM 256 GB 14\" Chrome OS",
-   "offer": false,
-   "price": 352.89,
-   "price_with_vat": 427,
-   "published_at": "2026-10-26 17:47:40",
-   "pvpr": null,
-   "pvpr_with_vat": null,
-   "ref": "POR-ASU-90NX07P1",
-   "slug": "portatil-chromebook-asus-cx34-intel-core-3-8-gb-ram-256-gb-14-chrome-os",
-   "summary": "Chromebook Asus de 14\" amb Intel Core 3 100U, 8 GB de RAM, 256 GB i Chrome OS.",
-   "summary_es": "Chromebook Asus de 14\" con Intel Core 3 100U, 8 GB de RAM, 256 GB y Chrome OS.",
-   "unit": "u",
-   "updated_at": "2026-10-26 17:47:58",
    "vat_pct": 21
   },
   {
@@ -3498,66 +3378,6 @@
    "vat_pct": 21
   },
   {
-   "availability": "unknown",
-   "body": "L'HP 27-cr0118ns és un ordinador tot en un amb pantalla Full HD de 27 polzades, processador Intel Core i5-1334U, 16 GB de RAM i SSD de 512 GB. Inclou teclat i ratolí sense fil HP, i té càmera amb tapa de privacitat per a videotrucades. Ve sense Windows (FreeDOS). Es pot lliurar amb el sistema operatiu instal·lat i configurat a la botiga.",
-   "body_es": "El HP 27-cr0118ns es un ordenador todo en uno con pantalla Full HD de 27 pulgadas, procesador Intel Core i5-1334U, 16 GB de RAM y SSD de 512 GB. Incluye teclado y ratón inalámbrico HP, y tiene cámara con tapa de privacidad para videotrucades. Viene sin Windows (FreeDOS). Se puede librar con el sistema operativo instalado y configurado en la tienda.",
-   "brand": "HP",
-   "category": "ordinadors-sobretaula",
-   "ean": "821844832189",
-   "featured": false,
-   "images": [
-    "/media/botiga/pc-hp-db9r0ea.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "DB9R0EA",
-   "name": "Ordinador All in One HP 27 Intel Core i5 16 GB RAM 512 GB SSD 27\" sense sistema operatiu",
-   "name_es": "Ordenador All in One HP 27 Intel Core i5 16 GB RAM 512 GB SSD 27\" sin sistema operativo",
-   "offer": false,
-   "price": 724.37,
-   "price_with_vat": 876.49,
-   "published_at": "2026-10-21 16:42:33",
-   "pvpr": null,
-   "pvpr_with_vat": null,
-   "ref": "PC-HP-DB9R0EA",
-   "slug": "ordinador-all-in-one-hp-27-intel-core-i5-16-gb-ram-512-gb-ssd-27-sense-sistema-o",
-   "summary": "Tot en un HP de 27\" amb Intel Core i5-1334U, 16 GB de RAM i SSD de 512 GB, amb teclat i ratolí sense fil.",
-   "summary_es": "Todo en un HP de 27\" con Intel Core i5-1334U, 16 GB de RAM y SSD de 512 GB, con teclado y ratón inalámbrico.",
-   "unit": "u",
-   "updated_at": "2026-11-02 09:58:25",
-   "vat_pct": 21
-  },
-  {
-   "availability": "unknown",
-   "body": "L'Asus V500 és un ordinador de sobretaula en format mini torre amb processador Intel Core 5 210H, 8 GB de RAM i un SSD de 512 GB. Ocupa poc espai i és ideal per a casa, la botiga o l'oficina. Es pot lliurar amb el sistema operatiu instal·lat i configurat a la botiga.",
-   "body_es": "El Asus V500 es un ordenador de sobremesa en formato mini torre con procesador Intel Core 5 210H, 8 GB de RAM y un SSD de 512 GB. Ocupa poco espacio y es ideal para casa, la tienda o la oficina. Se puede librar con el sistema operativo instalado y configurado en la tienda.",
-   "brand": "ASUS",
-   "category": "ordinadors-sobretaula",
-   "ean": "4711636561204",
-   "featured": false,
-   "images": [
-    "/media/botiga/pc-asu-90pf05r1.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "90PF05R1M01PE0",
-   "name": "Ordinador de sobretaula Asus V500 Intel Core 5 8 GB RAM 512 GB SSD sense sistema operatiu",
-   "name_es": "Ordenador de sobremesa Asus V500 Intel Core 5 8 GB RAM 512 GB SSD sin sistema operativo",
-   "offer": false,
-   "price": 477.68,
-   "price_with_vat": 577.99,
-   "published_at": "2026-10-21 16:42:33",
-   "pvpr": null,
-   "pvpr_with_vat": null,
-   "ref": "PC-ASU-90PF05R1",
-   "slug": "ordinador-de-sobretaula-asus-v500-intel-core-5-8-gb-ram-512-gb-ssd-sense-sistema",
-   "summary": "PC torre compacte Asus amb Intel Core 5 210H, 8 GB de RAM i SSD de 512 GB, sense sistema operatiu.",
-   "summary_es": "PC torre compacto Asus con Intel Core 5 210H, 8 GB de RAM y SSD de 512 GB, sin sistema operativo.",
-   "unit": "u",
-   "updated_at": "2026-11-02 09:58:25",
-   "vat_pct": 21
-  },
-  {
    "availability": "on_order",
    "body": "L'Asus VivoBook 15 porta un processador AMD Ryzen 7 7840HS d'alt rendiment, amb gràfics integrats Radeon, 8 GB de RAM i un SSD de 512 GB. Ideal per a qui necessita més potència per a programes exigents, edició lleugera o multitasca. Pantalla de 15,6 polzades i Windows 11.",
    "body_es": "El Asus VivoBook 15 puerta un procesador AMD Ryzen 7 7840HS de alto rendimiento, con gráficos integrados Radeon, 8 GB de RAM y un SSD de 512 GB. Ideal para quien necesita más potencia para programas exigentes, edición ligera o multitasca. Pantalla de 15,6 pulgadas y Windows 11.",
@@ -4012,41 +3832,6 @@
   },
   {
    "availability": "on_order",
-   "body": "El Samsung Galaxy S26 FE porta les característiques de la gamma Galaxy S a un preu més assequible: pantalla de 6,7 polzades, connexió 5G, 8 GB de RAM i 128 GB d'emmagatzematge. Color negre grafit.",
-   "body_es": "El Samsung Galaxy S26 FE puerta las características de la gamma Galaxy S a un precio más asequible: pantalla de 6,7 pulgadas, conexión 5G, 8 GB de RAM y 128 GB de almacenamiento. Color negro grafito.",
-   "brand": "SAMSUNG",
-   "category": "telefons-mobils",
-   "ean": "8806099395414",
-   "featured": false,
-   "images": [
-    "/media/botiga/tlf-sam-sms741bz.jpg",
-    "/media/botiga/tlf-sam-sms741bz-2.jpg",
-    "/media/botiga/tlf-sam-sms741bz-3.jpg",
-    "/media/botiga/tlf-sam-sms741bz-4.jpg",
-    "/media/botiga/tlf-sam-sms741bz-5.jpg",
-    "/media/botiga/tlf-sam-sms741bz-6.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "SMS741BZKDEUB",
-   "name": "Mòbil Samsung Galaxy S26 FE 8 GB 128 GB 6,7\" 5G Negre",
-   "name_es": "Móvil Samsung Galaxy S26 FE 8 GB 128 GB 6,7\" 5G Negro",
-   "offer": true,
-   "price": 516.93,
-   "price_with_vat": 625.49,
-   "published_at": "2026-10-21 16:42:33",
-   "pvpr": 619.01,
-   "pvpr_with_vat": 749,
-   "ref": "TLF-SAM-SMS741BZ",
-   "slug": "mobil-samsung-galaxy-s26-fe-8-gb-128-gb-6-7-5g-negre",
-   "summary": "Smartphone Samsung de la gamma Galaxy S, amb 5G, pantalla de 6,7\", 8 GB de RAM i 128 GB.",
-   "summary_es": "Smartphone Samsung de la gamma Galaxy S, con 5G, pantalla de 6,7\", 8 GB de RAM y 128 GB.",
-   "unit": "u",
-   "updated_at": "2026-11-02 09:58:25",
-   "vat_pct": 21
-  },
-  {
-   "availability": "on_order",
    "body": "El Xiaomi Redmi 17 ofereix una pantalla gran de 6,9 polzades, 4 GB de RAM i 128 GB d'emmagatzematge a un preu molt ajustat. Un mòbil complet per al dia a dia. Color blau.",
    "body_es": "El Xiaomi Redmi 17 ofrece una gran pantalla de 6,9 pulgadas, 4 GB de RAM y 128 GB de almacenamiento a un precio muy ajustado. Un móvil completo para el día a día. Color azul.",
    "brand": "XIAOMI",
@@ -4078,41 +3863,6 @@
    "summary_es": "Smartphone Xiaomi con pantalla de 6,9\", 4 GB de RAM y 128 GB de almacenamiento.",
    "unit": "u",
    "updated_at": "2026-11-02 09:58:25",
-   "vat_pct": 21
-  },
-  {
-   "availability": "unknown",
-   "body": "El Xiaomi Redmi A7 Pro és un mòbil econòmic amb pantalla de 6,9 polzades, 4 GB de RAM i 64 GB d'emmagatzematge. Ideal com a primer mòbil o per a qui vol un telèfon senzill per a trucades, missatges i xarxes socials. Color negre.",
-   "body_es": "El Xiaomi Redmi A7 Pro es un móvil económico con pantalla de 6,9 pulgadas, 4 GB de RAM y 64 GB de almacenamiento. Ideal como primero móvil o para quien quiere un teléfono sencillo para llamadas, mensajes y redes sociales. Color negro.",
-   "brand": "XIAOMI",
-   "category": "telefons-mobils",
-   "ean": "6932554493271",
-   "featured": false,
-   "images": [
-    "/media/botiga/tlf-xia-mzb0n5ue.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-2.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-3.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-4.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-5.jpg",
-    "/media/botiga/tlf-xia-mzb0n5ue-6.jpg"
-   ],
-   "kind": "product",
-   "layout": "page",
-   "model": "MZB0N5UEU",
-   "name": "Mòbil Xiaomi Redmi A7 Pro 4 GB 64 GB 6,9\" Negre",
-   "name_es": "Móvil Xiaomi Redmi A7 Pro 4 GB 64 GB 6,9\" Negro",
-   "offer": false,
-   "price": 113.22,
-   "price_with_vat": 137,
-   "published_at": "2026-10-20 22:34:46",
-   "pvpr": null,
-   "pvpr_with_vat": null,
-   "ref": "TLF-XIA-MZB0N5UE",
-   "slug": "mobil-xiaomi-redmi-a7-pro-4-gb-64-gb-6-9-negre",
-   "summary": "Smartphone Xiaomi amb pantalla gran de 6,9\", 4 GB de RAM i 64 GB d'emmagatzematge.",
-   "summary_es": "Smartphone Xiaomi con gran pantalla de 6,9\", 4 GB de RAM y 64 GB de almacenamiento.",
-   "unit": "u",
-   "updated_at": "2026-11-02 10:00:36",
    "vat_pct": 21
   },
   {
