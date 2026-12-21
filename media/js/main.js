@@ -43,6 +43,13 @@
     };
 
     // ---------- Google Analytics amb consentiment previ (Consent Mode v2, mode bàsic) ----------
+    // Només la web pública HTTPS: exclou proves, miralls i respostes de Cloudflare Access.
+    var host = location.hostname.toLowerCase();
+    var analiticaPermesa = location.protocol === "https:" &&
+        (host === "mtic.cat" || host === "www.mtic.cat") &&
+        !/^\/acces-denegat(?:[./]|$)/i.test(location.pathname);
+    var GA_DISABLE = "ga-disable-" + GA_ID;
+    window[GA_DISABLE] = true;
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };
     gtag("consent", "default", {
@@ -57,8 +64,9 @@
     function desa(v) { try { localStorage.setItem(CLAU_COOKIES, v); } catch (e) { } }
 
     function activaAnalitica() {
-        if (analiticaActiva) return;
+        if (!analiticaPermesa || analiticaActiva) return;
         analiticaActiva = true;
+        window[GA_DISABLE] = false;
         gtag("consent", "update", { analytics_storage: "granted" });
         gtag("js", new Date());
         gtag("config", GA_ID);
@@ -66,6 +74,25 @@
         s.async = true;
         s.src = "https://www.googletagmanager.com/gtag/js?id=" + GA_ID;
         document.head.appendChild(s);
+    }
+
+    // Desactiva l'etiqueta abans de qualsevol altra acció i elimina les galetes GA
+    // del domini. Si l'etiqueta ja estava carregada, recarrega sense Analytics.
+    function desactivaAnalitica() {
+        var estavaActiva = analiticaActiva;
+        analiticaActiva = false;
+        window[GA_DISABLE] = true;
+        gtag("consent", "update", { analytics_storage: "denied" });
+        document.cookie.split(";").forEach(function (c) {
+            var nom = c.split("=")[0].trim();
+            if (!/^_ga(_|$)/.test(nom)) return;
+            document.cookie = nom + "=; Max-Age=0; path=/";
+            if (host === "mtic.cat" || host === "www.mtic.cat") {
+                document.cookie = nom + "=; Max-Age=0; path=/; domain=." + host;
+                document.cookie = nom + "=; Max-Age=0; path=/; domain=.mtic.cat";
+            }
+        });
+        if (estavaActiva) location.reload();
     }
 
     function tancaAvis() {
@@ -90,8 +117,8 @@
             tancaAvis();
             if (v === "si") {
                 activaAnalitica();
-            } else if (analiticaActiva) {
-                gtag("consent", "update", { analytics_storage: "denied" });
+            } else if (v === "no") {
+                desactivaAnalitica();
             }
         });
         document.body.appendChild(a);
