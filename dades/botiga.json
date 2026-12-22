@@ -87,7 +87,7 @@
  ],
  "count": 69,
  "currency": "EUR",
- "generated_at": "2026-12-21 19:56:51",
+ "generated_at": "2026-12-22 02:24:54",
  "groups": [
   {
    "body": "Auriculars Logitech amb micròfon i connexió **USB**, pensats per a videotrucades, classes en línia i teletreball. Funcionen sense instal·lar res.",
@@ -2139,14 +2139,19 @@
      "vat_pct": 21
     },
     {
-     "availability": "unknown",
+     "availability": "on_order",
      "body": "El Logitech M190 ofereix una forma gran i corbada que omple la mà i fa més còmodes les jornades llargues davant l'ordinador. Connexió sense fil amb receptor USB, llest per fer servir en endollar-lo, i resolució de fins a 1000 DPI. Color gris.",
      "brand": "LOGITECH",
      "category": "teclats-i-ratolins",
      "ean": "5099206091832",
      "featured": false,
      "images": [
-      "/media/botiga/per-log-91000590.jpg"
+      "/media/botiga/per-log-91000590.jpg",
+      "/media/botiga/per-log-91000590-2.jpg",
+      "/media/botiga/per-log-91000590-3.jpg",
+      "/media/botiga/per-log-91000590-4.jpg",
+      "/media/botiga/per-log-91000590-5.jpg",
+      "/media/botiga/per-log-91000590-6.jpg"
      ],
      "kind": "product",
      "layout": "page",
