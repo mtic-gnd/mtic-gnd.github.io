@@ -271,7 +271,7 @@ def peu(idioma):
         '                </ul>\n'
         '            </div>\n'
         '            <div class="legal">\n'
-        f'                <span>© <span data-any>2026</span> {t["drets"]}</span>\n'
+        f'                <span>© <span data-any>{datetime.date.today().year}</span> {t["drets"]}</span>\n'
         f'{legal}\n'
         f'                <button type="button" data-obre-cookies>{t["config_cookies"]}</button>\n'
         '            </div>\n'
